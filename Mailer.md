@@ -8,4 +8,5 @@ We will be setting up docker containers with a very basic setup in order to run 
 * run `rails c` and check that the creation of an admin triggers the sending of an e-mail
 * in your browser, check the url : "localhost:1080" to confirm the e-mail
 
-Create a mailer service that can be triggered in the back office
+Create a mailer service that can be triggered in the back office : 
+On user page --> send offer
