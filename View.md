@@ -7,4 +7,4 @@
    In this section, we will write the view corresponding to the index of the items resource in the administration namespace. Run the command `rails db:seed`. You will notice that the table is empty for now. Make sure that it fills with the information from the database. Don't hesitate to use a partial.   
 
 Here's what your view should look like once it's complete : 
-![Référence pour les views](https://raw.githubusercontent.com/Tarek-Dinkespiler/coffee-shop/master/app/assets/images/screenshots/view.png)
+![Référence pour les views](https://raw.githubusercontent.com/Tarek-Dinkespiler/coffee-shop/master/app/assets/images/screenshots/view.png?token=AeiVvYL5OtVqBgXeDxn6U_WHJqEHnN2eks5cOgt1wA%3D%3D)
