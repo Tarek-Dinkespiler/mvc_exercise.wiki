@@ -81,7 +81,7 @@
 
 3. testing the model  
 
-   This part can be a lot more tricky. It's relatively easy to learn **how** to tests an object or a method (learning the syntax and checking the documentation), but it can be an art to design **what** to test. You will soon find out that you can't rely solely on a good coverage in order to consider that your code is fully tested. Your unit tests should be as elementary as possible, meaning that they should only test **one** element.   
+   This part can be a lot more tricky. It's relatively easy to learn **how** to test an object or a method (learning the syntax and checking the documentation), but it can be an art to design **what** to test. You will soon find out that you can't rely solely on a good coverage in order to consider that your code is fully tested. Your unit tests should be as elementary as possible, meaning that they should only test **one** element.   
 
    ```ruby
     describe 'Price' do
