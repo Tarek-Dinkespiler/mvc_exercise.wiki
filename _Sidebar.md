@@ -1,5 +1,6 @@
 **Wiki**
    * [Home](https://github.com/Tarek-Dinkespiler/mvc_exercise/wiki) 
+   * [Guidelines](https://github.com/Tarek-Dinkespiler/mvc_exercise/Guidelines) 
 
 **MVC exercise**
    * [Model](https://github.com/Tarek-Dinkespiler/mvc_exercise/wiki/Model)
