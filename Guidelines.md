@@ -1,5 +1,3 @@
-## Guidelines
-
    :raising_hand: **Ask for help !**
    This exercice is very guided. However, it important that you remember to ask for help if you're really stuck on an issue (specially if it's a configuration type !). You are a member of THP community. You have teammates and there is a slack channel dedicated to this course. 
 
