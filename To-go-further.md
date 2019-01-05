@@ -1,4 +1,4 @@
-**Congratulation! You're done for the week!**
+**Congratulations! You're done for the week!**
 
 As you know, it is mandatory to go further. It's up to you to choose which topic to dig. My advice would be to :
 
