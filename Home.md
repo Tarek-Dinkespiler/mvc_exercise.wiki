@@ -1,5 +1,5 @@
-Welcome to the mvc_exercise wiki!
+Welcome to the E-Commerce wiki!
 
-Follow through the categories in the given order. You will notice that the model part is much longer than the rest. It will obviously be our main focus point this week.
+Follow through the categories in the given order.
 
 **Work hard and Good luck !**
