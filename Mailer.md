@@ -6,7 +6,7 @@ We will be setting up docker containers with a very basic setup in order to run 
 * modify your **config/environments/development.rb** and **config/environments/test.rb** files according to the documentation for maildev
 * run `sidekiq -C config/sidekiq.yml`
 * run `rails c` and check that the creation of an admin triggers the sending of an e-mail
-* in your browser, check the url : "localhost:1080" to confirm the e-mail
+* in your browser, check the url : "localhost:1081" to confirm the e-mail
 
 Create a mailer service that can be triggered in the back office : 
 On user page --> send offer
